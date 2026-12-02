@@ -4,7 +4,7 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  --ink: #111a35;
+  --ink: #0b0d12;
   --ink-soft: #536078;
   --blue: #2447e8;
   --blue-soft: #edf2ff;
@@ -30,26 +30,26 @@ button:focus-visible, input:focus-visible { outline: 3px solid rgba(36, 71, 232,
 img { display: block; max-width: 100%; }
 
 .app-shell { min-height: 100vh; }
-.topbar { height: 76px; background: var(--surface); border-bottom: 1px solid var(--line); position: sticky; top: 0; z-index: 10; }
+.topbar { height: 76px; background: var(--ink); border-bottom: 1px solid #242936; position: sticky; top: 0; z-index: 10; }
 .topbar-inner { max-width: 1440px; height: 100%; margin: 0 auto; padding: 0 42px; display: flex; align-items: center; gap: 64px; }
 .brand-lockup { display: flex; align-items: center; gap: 10px; min-width: 144px; }
-.brand-mark { width: 31px; height: 31px; border-radius: 9px; background: var(--ink); display: inline-flex; flex-direction: column; justify-content: center; gap: 4px; padding: 0 7px; transform: rotate(-4deg); }
-.brand-mark span { display: block; height: 3px; border-radius: 9px; background: #fff; }
+.brand-mark { width: 31px; height: 31px; border-radius: 9px; background: #fff; display: inline-flex; flex-direction: column; justify-content: center; gap: 4px; padding: 0 7px; transform: rotate(-4deg); }
+.brand-mark span { display: block; height: 3px; border-radius: 9px; background: var(--ink); }
 .brand-mark span:last-child { width: 68%; background: #7ee2be; }
-.brand-word { font-size: 20px; font-weight: 800; letter-spacing: -.04em; }
+.brand-word { color: #fff; font-size: 20px; font-weight: 800; letter-spacing: -.04em; }
 .desktop-nav { display: flex; align-items: center; gap: 8px; flex: 1; }
-.desktop-nav button { display: inline-flex; align-items: center; gap: 8px; color: #768198; background: transparent; padding: 10px 13px; border-radius: 10px; font-size: 13px; font-weight: 700; transition: .2s ease; }
-.desktop-nav button:hover { color: var(--ink); background: #f6f8fc; }
-.desktop-nav button.active { color: var(--blue); background: var(--blue-soft); }
+.desktop-nav button { display: inline-flex; align-items: center; gap: 8px; color: #9ca6bb; background: transparent; padding: 10px 13px; border-radius: 10px; font-size: 13px; font-weight: 700; transition: .2s ease; }
+.desktop-nav button:hover { color: #fff; background: rgba(255,255,255,.08); }
+.desktop-nav button.active { color: #fff; background: rgba(36,71,232,.42); box-shadow: inset 0 0 0 1px rgba(129,151,255,.22); }
 .topbar-actions { display: flex; align-items: center; gap: 16px; }
 .icon-button { width: 35px; height: 35px; border-radius: 10px; display: inline-flex; align-items: center; justify-content: center; color: var(--ink-soft); background: transparent; cursor: pointer; transition: .2s ease; }
 .icon-button:hover { background: #f1f4f9; color: var(--ink); }
-.notification-button { position: relative; border: 1px solid var(--line); }
+.notification-button { position: relative; border: 1px solid #303646; color: #dce3f4; }
 .notification-button span { width: 6px; height: 6px; border-radius: 50%; background: #f16f68; position: absolute; top: 6px; right: 6px; border: 1px solid #fff; }
-.admin-chip { display: flex; align-items: center; gap: 9px; padding-left: 14px; border-left: 1px solid var(--line); }
-.admin-avatar { width: 31px; height: 31px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: var(--ink); color: white; font-size: 10px; font-weight: 800; }
+.admin-chip { display: flex; align-items: center; gap: 9px; padding-left: 14px; border-left: 1px solid #303646; }
+.admin-avatar { width: 31px; height: 31px; display: inline-flex; align-items: center; justify-content: center; border-radius: 50%; background: #fff; color: var(--ink); font-size: 10px; font-weight: 800; }
 .admin-chip strong, .admin-chip small { display: block; }
-.admin-chip strong { font-size: 12px; }
+.admin-chip strong { color: #fff; font-size: 12px; }
 .admin-chip small { font-size: 10px; color: #8993a6; margin-top: 2px; }
 .main-content { max-width: 1440px; padding: 48px 42px 70px; margin: 0 auto; }
 .section-header { display: flex; justify-content: space-between; align-items: end; gap: 20px; margin-bottom: 34px; }
