@@ -1,0 +1,1 @@
+{"routes":[{"path":"/","title":"BizData Dashboard"},{"path":"/dashboard","title":"BizData Dashboard"},{"path":"/customers","title":"Customers"},{"path":"/customers/new","title":"New Customer"},{"path":"/customers/:id","title":"Customer Detail"},{"path":"/owners","title":"Owners"},{"path":"/settings","title":"Settings"},{"path":"/404","title":"Not Found"}]}
